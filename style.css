@@ -1,0 +1,21 @@
+.stMainBlockContainer {max-width: 1140px; padding-top: 4rem;}
+.brand, .live {color:#6fe7c8; font:600 .77rem monospace; letter-spacing:.14em;}
+.brand {color:#edf3fa; font-size:1.1rem; margin-bottom:1.35rem;}
+.brand b {color:#6fe7c8; font-size:1.4rem;}
+[data-testid="stVerticalBlockBorderWrapper"] {background:#111923;}
+.stTextArea textarea {font: 1.06rem/1.65 monospace; letter-spacing:.08em;}
+.scroll {overflow:auto; text-align:center; padding:1.2rem 0;}
+.brackets {display:inline-block; border-inline:2px solid #6fe7c8; padding:.3rem .65rem;
+background:linear-gradient(#6fe7c8 0 0) left top,linear-gradient(#6fe7c8 0 0) right top,
+linear-gradient(#6fe7c8 0 0) left bottom,linear-gradient(#6fe7c8 0 0) right bottom;
+background-size:9px 2px; background-repeat:no-repeat;}
+.brackets td {border:none; text-align:center; padding:.42rem .85rem; font:1.18rem monospace; color:#eef6ff;}
+.stDownloadButton button {background:#68e5c3; color:#081a15; font-weight:bold;}
+@media (max-width:640px) {
+  .stMainBlockContainer {padding:3.6rem 1rem 2rem;}
+  .brand {font-size:.94rem; margin-bottom:.35rem;}
+  [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] .stTextArea):not(:has(.live)),
+  [data-testid="stHorizontalBlock"]:has(.stButton):not(:has(.live)) {flex-wrap:nowrap; gap:.45rem;}
+  [data-testid="stHorizontalBlock"]:not(:has(.live)) > [data-testid="stColumn"] {min-width:0; flex:1;}
+  .stButton button p {font-size:.8rem;}
+}
