@@ -112,11 +112,11 @@ Enter `1 2;3 4` in A. Switch between **Cofactor**, **Adjoint** and **Inverse** t
 ```math
 A=\begin{bmatrix}1&2\\3&4\end{bmatrix}
 \quad C=\begin{bmatrix}4&-3\\-2&1\end{bmatrix}
-\quad \operatorname{adj}(A)=\begin{bmatrix}4&-2\\-3&1\end{bmatrix}
+\quad C^{T}=\begin{bmatrix}4&-2\\-3&1\end{bmatrix}
 ```
 
 ```math
-A^{-1}=\frac{1}{-2}\operatorname{adj}(A)
+A^{-1}=\frac{1}{-2}C^{T}
 =\begin{bmatrix}-2&1\\3/2&-1/2\end{bmatrix}
 \qquad AA^{-1}=\begin{bmatrix}1&0\\0&1\end{bmatrix}
 ```
